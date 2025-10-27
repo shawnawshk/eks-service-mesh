@@ -1,0 +1,12 @@
+global:
+  spire:
+    clusterName: foo-eks-cluster
+    trustDomain: foo.com
+
+spire-server:
+  controllerManager:
+    watchClassless: true
+  caTTL: 720h
+
+spiffe-oidc-discovery-provider:
+  enabled: false

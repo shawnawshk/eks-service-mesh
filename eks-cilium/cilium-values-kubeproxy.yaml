@@ -1,0 +1,11 @@
+cni:
+  chainingMode: aws-cni
+  exclusive: false
+enableIPv4Masquerade: false
+hubble:
+  relay:
+    enabled: true
+  ui:
+    enabled: true
+routingMode: native
+kubeProxyReplacement: true

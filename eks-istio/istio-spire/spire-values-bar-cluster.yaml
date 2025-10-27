@@ -1,0 +1,11 @@
+global:
+  spire:
+    clusterName: bar-eks-cluster
+    trustDomain: bar.com
+
+spire-server:
+  controllerManager:
+    watchClassless: true
+
+spiffe-oidc-discovery-provider:
+  enabled: false
